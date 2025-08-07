@@ -1,0 +1,7 @@
+git init
+git status
+git add
+git commit -m "added new file"
+git restore filename
+
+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 
