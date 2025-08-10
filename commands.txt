@@ -3,5 +3,6 @@ git status
 git add
 git commit -m "added new file"
 git restore filename
-
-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 
+git remote set-url origin  https:// PAT(Path Access Token)@github.com/repository name
+git push origin master
+git clone
