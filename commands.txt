@@ -17,3 +17,5 @@ git swtich (branch name)
 
 # Type of Dev Branching
 Feature Branching
+
+#Head is latest commit in repository
