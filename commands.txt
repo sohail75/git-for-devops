@@ -6,3 +6,14 @@ git restore filename
 git remote set-url origin  https:// PAT(Path Access Token)@github.com/repository name
 git push origin master
 git clone
+#Git Branching
+git branch (branch name)
+git swtich (branch name)
+
+#Types of Branching
+1. Master
+2. Staging
+3. Dev
+
+# Type of Dev Branching
+Feature Branching
